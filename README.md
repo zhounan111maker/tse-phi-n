@@ -8,7 +8,7 @@ Integrator Networks"* (Yipeng Ma, Independent Researcher).
 
 **Archived release (citable):** concept DOI
 [10.5281/zenodo.25031325](https://doi.org/10.5281/zenodo.25031325) —
-this version [10.5281/zenodo.25031326](https://doi.org/10.5281/zenodo.25031326).
+this version [10.5281/zenodo.25031428](https://doi.org/10.5281/zenodo.25031428).
 
 ## Environment
 
