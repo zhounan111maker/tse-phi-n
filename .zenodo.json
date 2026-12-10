@@ -1,0 +1,30 @@
+{
+  "title": "TSE-Phi_N: Endogenous Self-Boundary Emergence in Broadcast-Coupled Integrator Networks",
+  "description": "<p>Code and data for the manuscript <em>\"The Illusion of Self and the Hallucination of the World: Endogenous Self-Boundary Emergence in Broadcast-Coupled Integrator Networks\"</em>.</p><p>A network of N=1000 heterogeneous leaky-integrator interfaces (tau=400 ms) coupled through a normalized global broadcast B(t)=tanh(Phi_N), in which the epistemic self-boundary (the F2 undecidable band) is endogenous: its width is modulated in real time by network synchrony r(t) and integration Phi_N(t).</p><p>Key results (N=30 seeds per cell, 270 runs total): a golden-triangle regime (k>=0.8, beta=0.6) with attribution accuracy >=0.999, 100% interface survival and hallucination <=3.3%; and a false-world hallucination regime at high broadcast gain (beta=1.2) in which 33.5% +/- 9.6% of internal sensory noise is misattributed to external physical forces.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ma, Yipeng",
+      "affiliation": "Independent Researcher, ExperienceOS Project"
+    }
+  ],
+  "keywords": [
+    "self-model",
+    "predictive processing",
+    "phase transition",
+    "computational psychiatry",
+    "hallucination",
+    "AI alignment",
+    "leaky integrator network",
+    "synchronization"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zhounan111maker/tse-phi-n",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

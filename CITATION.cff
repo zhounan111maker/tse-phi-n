@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article and this archive."
+type: software
+title: "TSE-Phi_N: Endogenous Self-Boundary Emergence in Broadcast-Coupled Integrator Networks"
+abstract: >-
+  Simulation code and data for a network of 1000 heterogeneous leaky-integrator
+  interfaces (tau = 400 ms) with an endogenous epistemic self-boundary (F2
+  undecidable band) modulated by synchrony r(t) and integration Phi_N(t).
+  Includes a 270-run multiseed parameter scan (9 k-beta cells x 30 seeds).
+authors:
+  - family-names: Ma
+    given-names: Yipeng
+    affiliation: "Independent Researcher, ExperienceOS Project"
+version: 0.2.1
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/zhounan111maker/tse-phi-n"
+keywords:
+  - self-model
+  - predictive processing
+  - phase transition
+  - computational psychiatry
+  - hallucination
