@@ -1,8 +1,14 @@
 # TSE-Φ_N: Endogenous Self-Boundary Emergence in Broadcast-Coupled Integrator Networks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25031325.svg)](https://doi.org/10.5281/zenodo.25031325)
+
 Code and data for the paper *"The Illusion of Self and the Hallucination of
 the World: Endogenous Self-Boundary Emergence in Broadcast-Coupled
 Integrator Networks"* (Yipeng Ma, Independent Researcher).
+
+**Archived release (citable):** concept DOI
+[10.5281/zenodo.25031325](https://doi.org/10.5281/zenodo.25031325) —
+this version [10.5281/zenodo.25031326](https://doi.org/10.5281/zenodo.25031326).
 
 ## Environment
 
